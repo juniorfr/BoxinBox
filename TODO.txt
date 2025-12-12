@@ -1,0 +1,4 @@
+TODO:
+	
+1 - Fazer gastar o dinheiro após comprar as caixas
+2 - pop-up dizendo que comprou a caixa

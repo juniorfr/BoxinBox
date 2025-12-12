@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://bxvvvndpk4nii"]
+
+[ext_resource type="Texture2D" uid="uid://c4rxb4d7l5hx5" path="res://sprites/Background_room.png" id="1_4ghn6"]
+[ext_resource type="Texture2D" uid="uid://s0esepnhje5p" path="res://sprites/Bed.png" id="2_coomn"]
+[ext_resource type="Texture2D" uid="uid://qgnu3c4l2umw" path="res://sprites/table.png" id="3_hjjvg"]
+[ext_resource type="Texture2D" uid="uid://dlusyivl0plbe" path="res://sprites/Laptop.png" id="4_jv3oc"]
+[ext_resource type="Texture2D" uid="uid://bgghdb2q560ft" path="res://sprites/Main_character.png" id="5_0e07o"]
+
+[node name="Room_Background" type="Sprite2D"]
+position = Vector2(160, 80)
+texture = ExtResource("1_4ghn6")
+
+[node name="Bed" type="Sprite2D" parent="."]
+position = Vector2(96, 0)
+texture = ExtResource("2_coomn")
+
+[node name="Table" type="Sprite2D" parent="."]
+position = Vector2(-104, 32)
+texture = ExtResource("3_hjjvg")
+
+[node name="Laptop" type="Sprite2D" parent="."]
+position = Vector2(-104, 8)
+texture = ExtResource("4_jv3oc")
+
+[node name="Player" type="Sprite2D" parent="."]
+position = Vector2(-72, 24)
+texture = ExtResource("5_0e07o")

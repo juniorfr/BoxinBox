@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8svhvecpl6nc"]
+
+[ext_resource type="Script" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bxvvvndpk4nii" path="res://room_background.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://bqsbu8bnwl7do" path="res://interface.tscn" id="6_7mycd"]
+
+[node name="Level" type="Node2D"]
+script = ExtResource("1_ig7tw")
+
+[node name="Room_Background" parent="." instance=ExtResource("2_h2yge")]
+position = Vector2(640, 359.5)
+scale = Vector2(4, 4.49375)
+
+[node name="Interface" parent="." instance=ExtResource("6_7mycd")]
+offset_top = 3.0517578e-05
+offset_bottom = 3.0517578e-05
